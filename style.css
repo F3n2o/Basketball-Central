@@ -1,0 +1,58 @@
+body {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    background-color: lightgray;
+    color: black;
+    margin: 30px;
+}
+
+nav {
+    background-color: navy;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    color: navy;
+    background-color: lightblue;
+    padding: 10px;
+}
+
+h2 {
+    color: darkred;
+}
+h3 {
+    color: lightblue;
+}
+footer {
+    background-color: lightblue;
+    color: darkblue;
+    padding: 10px;
+    position: center;
+    
+}
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: navy;
+    color: white;
+}
